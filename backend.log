@@ -1,0 +1,5 @@
+[24/Oct/2025 09:32:29] "GET /api/products/ HTTP/1.1" 200 3574
+[24/Oct/2025 09:33:58] "GET /api/products/ HTTP/1.1" 200 3574
+[24/Oct/2025 09:33:58] "GET /api/categories/ HTTP/1.1" 200 1858
+[24/Oct/2025 09:33:58] "GET /api/units/ HTTP/1.1" 200 1315
+[24/Oct/2025 09:33:58] "GET /api/dashboard/stats/ HTTP/1.1" 200 212

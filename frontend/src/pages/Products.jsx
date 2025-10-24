@@ -48,14 +48,20 @@ const Products = () => {
       setLoading(true);
       setError(null);
       
+      console.log('Fetching products and categories...');
+      
       const [productsRes, categoriesRes] = await Promise.all([
         apiEndpoints.getProducts(),
         apiEndpoints.getCategories(),
       ]);
       
-      setProducts(productsRes.data.results || productsRes.data);
-      setCategories(categoriesRes.data.results || categoriesRes.data);
+      console.log('Products response:', productsRes.data);
+      console.log('Categories response:', categoriesRes.data);
+      
+      setProducts(productsRes.data.results || productsRes.data || []);
+      setCategories(categoriesRes.data.results || categoriesRes.data || []);
     } catch (err) {
+      console.error('Error fetching data:', err);
       setError(apiHelpers.handleError(err));
     } finally {
       setLoading(false);

@@ -36,9 +36,9 @@ if not exist "node_modules" (
 start cmd /k "npm run dev"
 
 echo.
-echo ✅ Backend:  http://127.0.0.1:8000
-echo ✅ Frontend: http://127.0.0.1:5173
-echo ✅ Admin:    http://127.0.0.1:8000/admin/
+echo ✅ Backend:  http://localhost:8000
+echo ✅ Frontend: http://localhost:5173
+echo ✅ Admin:    http://localhost:8000/admin/
 echo.
 echo 🔑 Admin Login:
 echo    Username: admin

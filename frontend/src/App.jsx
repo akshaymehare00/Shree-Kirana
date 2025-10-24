@@ -10,6 +10,7 @@ import Sidebar from './components/Sidebar';
 
 // Pages
 import Dashboard from './pages/Dashboard';
+import SimpleDashboard from './pages/SimpleDashboard';
 import Products from './pages/Products';
 import ProductForm from './pages/ProductForm';
 import Stock from './pages/Stock';
@@ -20,6 +21,7 @@ import POS from './pages/POS';
 import Reports from './pages/Reports';
 import Categories from './pages/Categories';
 import Settings from './pages/Settings';
+import TestConnection from './pages/TestConnection';
 
 // Create theme with Marathi font support
 const theme = createTheme({
@@ -96,8 +98,9 @@ function App() {
             }}
           >
             <Routes>
-              <Route path="/" element={<Dashboard />} />
-              <Route path="/dashboard" element={<Dashboard />} />
+              <Route path="/" element={<SimpleDashboard />} />
+              <Route path="/dashboard" element={<SimpleDashboard />} />
+              <Route path="/dashboard-full" element={<Dashboard />} />
               <Route path="/products" element={<Products />} />
               <Route path="/products/new" element={<ProductForm />} />
               <Route path="/products/edit/:id" element={<ProductForm />} />
@@ -109,6 +112,7 @@ function App() {
               <Route path="/reports" element={<Reports />} />
               <Route path="/categories" element={<Categories />} />
               <Route path="/settings" element={<Settings />} />
+              <Route path="/test" element={<TestConnection />} />
             </Routes>
           </Box>
         </Box>

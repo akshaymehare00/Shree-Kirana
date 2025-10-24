@@ -23,7 +23,7 @@ import {
   People,
   Refresh,
 } from '@mui/icons-material';
-import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart, Bar } from 'recharts';
+import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import { apiEndpoints, apiHelpers } from '../services/api';
 
 const Dashboard = () => {

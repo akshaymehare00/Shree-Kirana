@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
 import {
   Box,
   Typography,
@@ -29,10 +30,12 @@ import {
   TrendingDown as LowStockIcon,
   Schedule as ExpiryIcon,
   Edit as EditIcon,
+  Add as AddIcon,
 } from '@mui/icons-material';
 import { apiEndpoints, apiHelpers } from '../services/api';
 
 const Stock = () => {
+  const navigate = useNavigate();
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
@@ -112,9 +115,19 @@ const Stock = () => {
 
   return (
     <Box>
-      <Typography variant="h4" component="h1" fontWeight="bold" sx={{ mb: 3 }}>
-        Stock Management / स्टॉक व्यवस्थापन
-      </Typography>
+      <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mb: 3 }}>
+        <Typography variant="h4" component="h1" fontWeight="bold">
+          Stock Management / स्टॉक व्यवस्थापन
+        </Typography>
+        <Button
+          variant="contained"
+          startIcon={<AddIcon />}
+          onClick={() => navigate('/products/new')}
+          size="large"
+        >
+          Add Product / उत्पादन जोडा
+        </Button>
+      </Box>
 
       {error && (
         <Alert severity="error" sx={{ mb: 2 }}>
